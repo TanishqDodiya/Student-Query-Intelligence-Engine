@@ -1,0 +1,4 @@
+{
+  "question": "what is normalization in dbms",
+  "answer": "Normalization is the process of organizing data in a database to reduce redundancy and improve data integrity. It involves dividing large tables into smaller ones and defining relationships between them. Normal forms include 1NF (atomic values), 2NF (no partial dependency), 3NF (no transitive dependency), and BCNF (every determinant is a candidate key)."
+}

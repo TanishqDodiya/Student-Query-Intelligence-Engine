@@ -1,0 +1,4 @@
+{
+  "question": "what is big o notation",
+  "answer": "Big O notation is a mathematical notation used to describe the upper bound of an algorithm's time or space complexity. It expresses how the runtime or memory usage grows as the input size increases. Common complexities include O(1) constant, O(log n) logarithmic, O(n) linear, O(n log n) linearithmic, O(n²) quadratic, and O(2^n) exponential."
+}

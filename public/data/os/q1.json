@@ -1,0 +1,4 @@
+{
+  "question": "difference between process and thread",
+  "answer": "A process is an independent program in execution with its own memory space, while a thread is a lightweight unit of execution within a process that shares memory with other threads. Processes are isolated and communicate via IPC, whereas threads share data directly. Thread creation is faster and uses less overhead than process creation."
+}

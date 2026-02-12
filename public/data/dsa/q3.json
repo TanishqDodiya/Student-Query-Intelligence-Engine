@@ -1,0 +1,4 @@
+{
+  "question": "what is queue in dsa",
+  "answer": "A queue is a linear data structure that follows the FIFO (First In, First Out) principle. Elements are added at the rear and removed from the front. Common operations include enqueue (add), dequeue (remove), and front (view first element). Queues are used in BFS traversal, task scheduling, and buffering."
+}

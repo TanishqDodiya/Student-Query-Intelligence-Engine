@@ -1,0 +1,4 @@
+{
+  "question": "why is my code not running",
+  "answer": "Common reasons for code not running include: syntax errors (missing brackets, semicolons), runtime errors (null pointer, division by zero), logical errors, missing dependencies or imports, incorrect file paths, environment issues (wrong compiler version), or infinite loops. Check error messages carefully and use debugging tools to identify the issue."
+}

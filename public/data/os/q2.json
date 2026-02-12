@@ -1,0 +1,4 @@
+{
+  "question": "what is deadlock",
+  "answer": "Deadlock is a situation in operating systems where two or more processes are unable to proceed because each is waiting for resources held by the other. Four conditions must hold simultaneously: mutual exclusion, hold and wait, no preemption, and circular wait. Prevention strategies include resource ordering and deadlock detection algorithms."
+}

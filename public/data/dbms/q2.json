@@ -1,0 +1,4 @@
+{
+  "question": "what is sql",
+  "answer": "SQL (Structured Query Language) is a standard programming language used to manage and manipulate relational databases. It allows you to create, read, update, and delete data (CRUD operations). Key commands include SELECT, INSERT, UPDATE, DELETE, CREATE TABLE, and JOIN. SQL is essential for backend development and data analysis."
+}

@@ -1,0 +1,4 @@
+{
+  "question": "what is linked list",
+  "answer": "A linked list is a linear data structure where elements (nodes) are stored in non-contiguous memory locations. Each node contains data and a pointer/reference to the next node. Types include singly linked list, doubly linked list, and circular linked list. Advantages include dynamic size and efficient insertion/deletion."
+}

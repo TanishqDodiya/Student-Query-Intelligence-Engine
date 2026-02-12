@@ -1,0 +1,4 @@
+{
+  "question": "what is stack in dsa",
+  "answer": "A stack is a linear data structure that follows the LIFO (Last In, First Out) principle. Elements are added and removed from the same end called the 'top'. Common operations include push (add), pop (remove), and peek (view top element). Stacks are used in function calls, undo operations, and expression evaluation."
+}
